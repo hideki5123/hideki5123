@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Hideki.
+# Hi there, I'm Hideki 👋
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=hideki5123&label=Profile%20Views&style=flat-square&color=5C2D91)
 
@@ -20,8 +20,8 @@
 <br/>
 
 <a href="https://github.com/hideki5123">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hideki5123&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hideki5123&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hideki5123&show_icons=true&theme=tokyonight&hide_border=true&timestamp=1" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hideki5123&layout=compact&theme=tokyonight&hide_border=true&timestamp=1" />
 </a>
 
 <br/>

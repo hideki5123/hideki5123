@@ -1,40 +1,9 @@
 <div align="center">
 
-# Hi there, I'm Hideki 👋
+# Hi there, I'm Hideki.
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=hideki5123&label=Profile%20Views&style=flat-square&color=5C2D91)
 
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-</a>
-<a href="https://dotnet.microsoft.com/" target="_blank">
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
-</a>
-<a href="https://unity.com/" target="_blank">
-  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-</a>
-<a href="https://www.unrealengine.com/" target="_blank">
-  <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
-</a>
-
-<br/>
-
-<a href="https://github.com/hideki5123">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hideki5123&show_icons=true&theme=tokyonight&hide_border=true&timestamp=1" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hideki5123&layout=compact&theme=tokyonight&hide_border=true&timestamp=1" />
-</a>
-
-<br/>
-
-<a href="https://twitter.com/00sya" target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter" />
-</a>
-<a href="https://www.linkedin.com/in/%E8%8B%B1%E8%B2%B4-%E5%B0%8F%E6%B1%A0-01297114b/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://youtrust.jp/users/f96ae6618c833b47125ab4ab86fa6472" target="_blank">
-  <img src="https://img.shields.io/badge/Youtrust-222222?style=flat-square&logoColor=white" alt="Youtrust" />
-</a>
 
 </div>
 
@@ -73,3 +42,37 @@
   - 📄 [Featured on Unreal Engine Spotlight (EN)](https://www.unrealengine.com/en-US/spotlights/toyota-evaluates-vehicle-ergonomics-utilizing-vr-and-unreal-engine?lang=en-US)
 - **HILS Operations**: Operational support of VN-HILS (Vehicle Network - Hardware in the Loop Simulation).
 - **MBD**: Promotion and utilization of Model-Based Development in vehicle developments.
+
+
+
+---
+
+<br/>
+
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
+  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+</a>
+<a href="https://dotnet.microsoft.com/" target="_blank">
+  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
+</a>
+<a href="https://unity.com/" target="_blank">
+  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=hideki5123&theme=flat&column=7&no-frame=true&margin-w=15" alt="Trophies" />
+</a>
+
+<br/><br/>
+
+<a href="https://twitter.com/00sya" target="_blank">
+  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter" />
+</a>
+<a href="https://www.linkedin.com/in/%E8%8B%B1%E8%B2%B4-%E5%B0%8F%E6%B1%A0-01297114b/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://youtrust.jp/users/f96ae6618c833b47125ab4ab86fa6472" target="_blank">
+  <img src="https://img.shields.io/badge/Youtrust-222222?style=flat-square&logoColor=white" alt="Youtrust" />
+</a>

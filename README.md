@@ -2,23 +2,31 @@
 
 # Hi there, I'm Hideki.
 
-![Visitor Count](https://komarev.com/ghpvc/?username=DBKKH&label=Profile%20Views&style=flat-square&color=5C2D91)
+![Visitor Count](https://komarev.com/ghpvc/?username=hideki5123&label=Profile%20Views&style=flat-square&color=5C2D91)
 
-<img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
-<img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" />
-<img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white" />
-
-<br/>
-
-<a href="https://github.com/DBKKH">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DBKKH&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DBKKH&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
+  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+</a>
+<a href="https://dotnet.microsoft.com/" target="_blank">
+  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
+</a>
+<a href="https://unity.com/" target="_blank">
+  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+</a>
+<a href="https://www.unrealengine.com/" target="_blank">
+  <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
 </a>
 
 <br/>
 
-<a href="https://twitter.com/hideki5123" target="_blank">
+<a href="https://github.com/hideki5123">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hideki5123&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hideki5123&layout=compact&theme=tokyonight&hide_border=true" />
+</a>
+
+<br/>
+
+<a href="https://twitter.com/00sya" target="_blank">
   <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" alt="Twitter" />
 </a>
 <a href="https://www.linkedin.com/in/%E8%8B%B1%E8%B2%B4-%E5%B0%8F%E6%B1%A0-01297114b/" target="_blank">

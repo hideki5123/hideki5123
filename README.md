@@ -12,10 +12,10 @@
 ## 💼 Jobs
 
 ### Telexistence Inc.
-**VR Frontend Engineer** (2020.09 〜 Present)
+**Cockpit Engineer** (2020.09 〜 Present)
 [https://tx-inc.com/ja/top/](https://tx-inc.com/ja/top/)
 
-> *VR Cockpit development*
+> *VR Application development for robot teleoperation*
 - **Robot OS Integration**: Implement VR application of robot operating system.
 - **GUI Implementation**: Develop GUI for the robot management system.
 - **System Design**: Gather/analyze requirements and design software architecture.
